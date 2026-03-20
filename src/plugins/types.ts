@@ -103,6 +103,10 @@ export type OpenClawPluginToolContext = {
   /** Whether the trusted sender is an owner. */
   senderIsOwner?: boolean;
   sandboxed?: boolean;
+  /** Current Slack channel ID (from channel threading adapter). */
+  currentChannelId?: string;
+  /** Current Slack thread timestamp (from channel threading adapter). */
+  currentThreadTs?: string;
 };
 
 export type OpenClawPluginToolFactory = (

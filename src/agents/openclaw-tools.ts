@@ -244,6 +244,8 @@ export function createOpenClawTools(
       requesterSenderId: options?.requesterSenderId ?? undefined,
       senderIsOwner: options?.senderIsOwner ?? undefined,
       sandboxed: options?.sandboxed,
+      currentChannelId: options?.currentChannelId,
+      currentThreadTs: options?.currentThreadTs,
     },
     existingToolNames: new Set(tools.map((tool) => tool.name)),
     toolAllowlist: options?.pluginToolAllowlist,
